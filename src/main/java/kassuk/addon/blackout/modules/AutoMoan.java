@@ -61,7 +61,7 @@ public class AutoMoan extends BlackOutModule {
         //please fucking end me
         "fuck me harder daddy",
         "deeper! daddy deeper!",
-        "Fuck yes your so big!",
+        "Fuck yes you're so big!",
         "I love your cock %s!",
         //I want to deepthroat a fucking loaded 12 gauge shotgun and pull the trigger
         "Do not stop fucking my ass before i cum!",
