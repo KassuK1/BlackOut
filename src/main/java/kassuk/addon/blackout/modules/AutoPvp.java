@@ -147,7 +147,7 @@ public class AutoPvp extends BlackOutModule {
     );
     private final Setting<Integer> totemAmount = sgSuicide.add(new IntSetting.Builder()
         .name("Totem Amount")
-        .description("Suicides if there is under x amount of crystals in inventory.")
+        .description("Suicides if there is under x amount of totems in inventory.")
         .defaultValue(0)
         .min(0)
         .sliderRange(0, 16)
@@ -163,7 +163,7 @@ public class AutoPvp extends BlackOutModule {
     );
     private final Setting<Integer> gappleAmount = sgSuicide.add(new IntSetting.Builder()
         .name("Gapple Amount")
-        .description("Suicides if there is under x amount of crystals in inventory.")
+        .description("Suicides if there is under x amount of gapples in inventory.")
         .defaultValue(0)
         .min(0)
         .sliderRange(0, 256)
